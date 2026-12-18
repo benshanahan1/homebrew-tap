@@ -1,9 +1,9 @@
 cask "jot" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.1"
-  sha256 arm:   "40c15f98fe8a5328488d74b7a23f534b447a39a676dbd9c1d0759bb27079cefb",
-         intel: "1d34514476927231cdf6ef9d62400fb23e61c09a1c6365253859d2eb523bdc0b"
+  version "0.2.2"
+  sha256 arm:   "6aeda82f9388ca227c5326cb6ba31758a486f80992cc423e249eb1214e0afa18",
+         intel: "8645963e673037f382eb337eb20af15653d0cf25de02bbf657aecf47cb6a87e3"
 
   url "https://github.com/benshanahan1/jot/releases/download/v#{version}/jot_#{version}_#{arch}.dmg"
   name "jot"
